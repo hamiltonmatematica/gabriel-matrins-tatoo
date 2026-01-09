@@ -1,0 +1,7 @@
+{
+  "name": "Gaabink - Epic Tattoo Experience",
+  "description": "A high-end, immersive web experience for Gaabink Tattoo Studio, featuring an AI-powered creative consultant and a premium visual portfolio.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
